@@ -110,7 +110,7 @@ section.block:nth-of-type(even) { background: var(--bg-alt); }
 .programs { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 22px; }
 .prog { background: var(--card); border-radius: 24px; overflow: hidden; box-shadow: 0 6px 24px rgba(0,0,0,.06); transition: transform .25s; }
 .prog:hover { transform: translateY(-6px); }
-.prog-img { height: 180px; background: var(--main-soft); display: grid; place-items: center; font-size: 64px; }
+.prog-img { height: 180px; background: var(--main-soft); display: grid; grid-template-rows: 100%; grid-template-columns: 100%; place-items: center; font-size: 64px; overflow: hidden; }
 .prog-img img { width: 100%; height: 100%; object-fit: cover; }
 .prog-body { padding: 20px 22px 24px; }
 .prog-body h4 { font-family: "Jua", sans-serif; font-weight: 400; font-size: 22px; }
@@ -249,3 +249,5 @@ header nav, header .menu-btn { transition: opacity .3s, visibility .3s; }
   100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) scale(1.1) rotate(var(--rot)); }
 }
 .lotus-fly svg { display: block; width: 100%; height: auto; filter: drop-shadow(0 2px 3px rgba(0,0,0,.25)); }
+/* 교육 이야기 카드: 넓은 화면에서는 한 줄에 3개 */
+@media (min-width: 861px) { .programs { grid-template-columns: repeat(3, 1fr); } .prog-img { height: 200px; } }
