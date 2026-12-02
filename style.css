@@ -90,9 +90,9 @@ section.block:nth-of-type(even) { background: var(--bg-alt); }
 .badge { background: var(--card); border: 1px solid var(--line); padding: 12px 22px; border-radius: 99px; font-size: 17px; box-shadow: 0 4px 14px rgba(0,0,0,.04); }
 
 /* 소개 */
-.about { display: grid; grid-template-columns: 360px 1fr; gap: 64px; align-items: start; }
+.about { display: grid; grid-template-columns: 270px 1fr; gap: 64px; align-items: start; }
 .about-photo { position: relative; position: sticky; top: 110px; }
-.about-photo img { width: 100%; height: 440px; object-fit: cover; border-radius: 200px 200px 28px 28px; }
+.about-photo img { width: 100%; height: 330px; object-fit: cover; border-radius: 200px 200px 28px 28px; }
 .about-photo::before { content: ""; position: absolute; inset: 22px -22px -22px 22px; border: 2px dashed var(--point); border-radius: 200px 200px 28px 28px; z-index: -1; }
 .about h3 { font-family: "Jua", sans-serif; font-weight: 400; font-size: clamp(24px, 3vw, 32px); line-height: 1.45; white-space: pre-line; color: var(--text); }
 .about .greet { margin-top: 20px; color: var(--text-soft); white-space: pre-line; }
@@ -192,8 +192,8 @@ footer b { font-family: "Jua", sans-serif; font-weight: 400; font-size: 22px; co
   .day-photos img { height: 220px; border-radius: 20px; }
   .day-photos img:nth-child(2) { margin-top: 30px; height: 190px; }
   .about, .enroll, .loc { grid-template-columns: 1fr; gap: 36px; }
-  .about-photo { position: relative; top: 0; width: 72%; max-width: 280px; margin: 0 auto; }
-  .about-photo img { height: 330px; }
+  .about-photo { position: relative; top: 0; width: 60%; max-width: 210px; margin: 0 auto; }
+  .about-photo img { height: 250px; }
   .about-photo::before { inset: 14px -10px -14px 10px; }
   .routine::before { left: 74px; }
   .r-item { grid-template-columns: 58px 32px 1fr; }
