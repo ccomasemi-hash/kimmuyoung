@@ -106,7 +106,7 @@ const SITE = {
       { icon: "🚻", name: "유아 화장실", text: "안전 손잡이와 유아용 변기를 갖춘 깨끗한 화장실", photo: "images/fac-restroom.jpg" },
       { icon: "🛝", name: "실외 놀이터", text: "미끄럼틀과 오르기 놀이를 마음껏 즐기는 곳", photo: "images/playground.jpg" },
       { icon: "🌸", name: "연꽃 정원", text: "여름이면 연꽃이 피어나는 자연 관찰 정원", photo: "images/lotus.jpg" },
-      { icon: "🚌", name: "통학 차량", text: "안전하게 등원과 하원을 함께하는 차량", photo: "" },
+      { icon: "🚌", name: "통학 차량", text: "안전하게 등원과 하원을 함께하는 차량", photo: "images/fac-bus.jpg" },
     ],
   },
 
