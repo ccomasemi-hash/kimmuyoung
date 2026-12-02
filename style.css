@@ -63,10 +63,10 @@ header.solid .menu-btn { color: var(--text); }
 .btn-main { background: var(--main); color: #fff; }
 .btn-ghost { background: rgba(255,255,255,.9); color: var(--text); }
 .hero-menu-wrap { position: absolute; left: 0; right: 0; bottom: 34px; z-index: 2; }
-.hero-menu { display: grid; grid-template-columns: repeat(auto-fit, minmax(96px, 1fr)); gap: 10px; }
-.hero-menu a { display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 6px; border-radius: 20px; background: rgba(255,255,255,.9); color: var(--text); font-weight: 700; font-size: 15px; text-align: center; box-shadow: 0 6px 18px rgba(0,0,0,.12); transition: transform .2s, background .2s; }
-.hero-menu a span { font-size: 26px; line-height: 1; }
-.hero-menu a:hover { transform: translateY(-4px); background: #fff; color: var(--main); }
+.hero-menu { display: grid; grid-template-columns: repeat(9, 1fr); gap: 6px; max-width: 700px; }
+.hero-menu a { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 7px 2px; border-radius: 12px; background: rgba(255,255,255,.9); color: var(--text); font-weight: 700; font-size: 11px; line-height: 1.25; text-align: center; word-break: keep-all; box-shadow: 0 4px 12px rgba(0,0,0,.12); transition: transform .2s, background .2s; }
+.hero-menu a span { font-size: 16px; line-height: 1; }
+.hero-menu a:hover { transform: translateY(-2px); background: #fff; color: var(--main); }
 .scroll-hint { position: absolute; bottom: 28px; left: 50%; transform: translateX(-50%); z-index: 2; width: 44px; height: 44px; border-radius: 50%; background: rgba(255,255,255,.85); display: grid; place-items: center; font-size: 20px; animation: bob 2s infinite; }
 @keyframes bob { 50% { transform: translate(-50%, 8px); } }
 
@@ -214,13 +214,13 @@ footer b { font-family: "Jua", sans-serif; font-weight: 400; font-size: 22px; co
 @media (max-width: 860px) { .mascot { grid-template-columns: 1fr; gap: 32px; } }
 
 /* 메인화면 메뉴: 화면이 좁을 때 */
-@media (max-width: 1000px) { .hero-menu { grid-template-columns: repeat(5, 1fr); } }
+@media (max-width: 1000px) { .hero-menu { grid-template-columns: repeat(9, 1fr); } }
 @media (max-width: 860px) {
   .hero { align-items: flex-start; padding-top: 110px; }
   .hero-menu-wrap { bottom: 20px; }
-  .hero-menu { gap: 8px; grid-template-columns: repeat(3, 1fr); }
-  .hero-menu a { padding: 10px 2px; font-size: 12.5px; border-radius: 16px; gap: 4px; }
-  .hero-menu a span { font-size: 22px; }
+  .hero-menu { gap: 5px; grid-template-columns: repeat(5, 1fr); }
+  .hero-menu a { padding: 5px 1px; font-size: 10px; border-radius: 10px; gap: 2px; }
+  .hero-menu a span { font-size: 14px; }
   .hero-btns { margin-top: 22px; }
 }
 
