@@ -63,7 +63,7 @@ header.solid .menu-btn { color: var(--text); }
 .btn-main { background: var(--main); color: #fff; }
 .btn-ghost { background: rgba(255,255,255,.9); color: var(--text); }
 .hero-menu-wrap { position: absolute; left: 0; right: 0; bottom: 34px; z-index: 2; }
-.hero-menu { display: grid; grid-template-columns: repeat(9, 1fr); gap: 6px; max-width: 700px; }
+.hero-menu { display: grid; grid-template-columns: repeat(10, 1fr); gap: 6px; max-width: 760px; }
 .hero-menu a { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: 7px 2px; border-radius: 12px; background: rgba(255,255,255,.9); color: var(--text); font-weight: 700; font-size: 11px; line-height: 1.25; text-align: center; word-break: keep-all; box-shadow: 0 4px 12px rgba(0,0,0,.12); transition: transform .2s, background .2s; }
 .hero-menu a span { font-size: 16px; line-height: 1; }
 .hero-menu a:hover { transform: translateY(-2px); background: #fff; color: var(--main); }
@@ -214,7 +214,7 @@ footer b { font-family: "Jua", sans-serif; font-weight: 400; font-size: 22px; co
 @media (max-width: 860px) { .mascot { grid-template-columns: 1fr; gap: 32px; } }
 
 /* 메인화면 메뉴: 화면이 좁을 때 */
-@media (max-width: 1000px) { .hero-menu { grid-template-columns: repeat(9, 1fr); } }
+@media (max-width: 1000px) { .hero-menu { grid-template-columns: repeat(10, 1fr); } }
 @media (max-width: 860px) {
   .hero { align-items: flex-start; padding-top: 110px; }
   .hero-menu-wrap { bottom: 20px; }
@@ -251,3 +251,17 @@ header nav, header .menu-btn { transition: opacity .3s, visibility .3s; }
 .lotus-fly svg { display: block; width: 100%; height: auto; filter: drop-shadow(0 2px 3px rgba(0,0,0,.25)); }
 /* 교육 이야기 카드: 넓은 화면에서는 한 줄에 3개 */
 @media (min-width: 861px) { .programs { grid-template-columns: repeat(3, 1fr); } .prog-img { height: 200px; } }
+
+/* 연꽃 중점 과제 */
+.focus-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 10px; }
+.focus-card { background: var(--card); border-radius: 24px; padding: 26px 24px; box-shadow: 0 6px 24px rgba(0,0,0,.06); border-top: 5px solid var(--main); }
+.focus-card:nth-child(even) { border-top-color: var(--point); }
+.focus-top { display: flex; gap: 14px; align-items: center; margin-bottom: 16px; }
+.focus-icon { flex: none; width: 54px; height: 54px; border-radius: 50%; background: var(--main-soft); display: grid; place-items: center; font-size: 28px; }
+.focus-top h4 { font-size: 18px; margin: 0 0 3px; }
+.focus-top small { color: var(--text-soft); font-size: 13.5px; line-height: 1.4; display: block; word-break: keep-all; }
+.focus-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
+.focus-card li { position: relative; padding-left: 18px; font-size: 15px; line-height: 1.6; word-break: keep-all; }
+.focus-card li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--point); }
+@media (max-width: 1000px) { .focus-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .focus-grid { grid-template-columns: 1fr; } .focus-card { padding: 22px 20px; } }

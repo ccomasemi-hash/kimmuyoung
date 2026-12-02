@@ -90,6 +90,18 @@ if (S.edu.show) sections.push({
   </div></section>`,
 });
 
+if (S.focus && S.focus.show) sections.push({
+  id: "focus", menu: "중점 과제",
+  html: `<section class="block" id="focus"><div class="wrap">
+    ${head("🪷", S.focus.title)}
+    <p class="edu-text reveal">${esc(S.focus.text)}</p>
+    <div class="focus-grid">${S.focus.items.map((f) => `<div class="focus-card reveal">
+      <div class="focus-top"><span class="focus-icon">${esc(f.icon)}</span><div><h4>${esc(f.name)}</h4><small>${esc(f.sub)}</small></div></div>
+      <ul>${f.points.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
+    </div>`).join("")}</div>
+  </div></section>`,
+});
+
 if (S.routine.show) sections.push({
   id: "routine", menu: "하루 일과",
   html: `<section class="block" id="routine"><div class="wrap">
@@ -158,7 +170,7 @@ if (S.location.show) {
 
 /* ---------- 화면에 그리기 ---------- */
 document.getElementById("main").innerHTML = sections.map((s) => s.html).join("");
-const menuIcons = { day: "🌱", about: "🏡", mascot: "🌸", facility: "🏫", edu: "🌳", routine: "⏰", story: "📷", enroll: "🎒", location: "📍" };
+const menuIcons = { day: "🌱", about: "🏡", mascot: "🌸", facility: "🏫", edu: "🌳", focus: "🪷", routine: "⏰", story: "📷", enroll: "🎒", location: "📍" };
 document.getElementById("heroMenu").innerHTML = sections.filter((s) => s.id !== "top")
   .map((s) => `<a href="#${s.id}"><span>${menuIcons[s.id] || "⭐"}</span>${esc(s.menu)}</a>`).join("");
 document.getElementById("navList").innerHTML = sections.filter((s) => s.id !== "top").map((s) => `<li><a href="#${s.id}">${esc(s.menu)}</a></li>`).join("");
