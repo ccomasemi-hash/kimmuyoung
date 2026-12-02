@@ -263,5 +263,9 @@ header nav, header .menu-btn { transition: opacity .3s, visibility .3s; }
 .focus-card ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 9px; }
 .focus-card li { position: relative; padding-left: 18px; font-size: 15px; line-height: 1.6; word-break: keep-all; }
 .focus-card li::before { content: ""; position: absolute; left: 2px; top: .62em; width: 7px; height: 7px; border-radius: 50%; background: var(--point); }
+.focus-photos { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: -6px -4px 18px; }
+.focus-photos .fac { border-radius: 12px; overflow: hidden; aspect-ratio: 4 / 3; cursor: zoom-in; box-shadow: none; background: none; }
+.focus-photos img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .3s; }
+.focus-photos .fac:hover img { transform: scale(1.05); }
 @media (max-width: 1000px) { .focus-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .focus-grid { grid-template-columns: 1fr; } .focus-card { padding: 22px 20px; } }

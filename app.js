@@ -96,6 +96,7 @@ if (S.focus && S.focus.show) sections.push({
     ${head("🪷", S.focus.title)}
     <p class="edu-text reveal">${esc(S.focus.text)}</p>
     <div class="focus-grid">${S.focus.items.map((f) => `<div class="focus-card reveal">
+      ${f.photos && f.photos.length ? `<div class="focus-photos">${f.photos.map((ph) => `<div class="fac zoom" data-src="${esc(ph)}" data-text="${esc(f.name)}"><img src="${esc(ph)}" alt="" loading="lazy"></div>`).join("")}</div>` : ""}
       <div class="focus-top"><span class="focus-icon">${esc(f.icon)}</span><div><h4>${esc(f.name)}</h4><small>${esc(f.sub)}</small></div></div>
       <ul>${f.points.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
     </div>`).join("")}</div>

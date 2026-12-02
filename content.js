@@ -122,7 +122,9 @@ const SITE = {
         "2단계 · 놀이와 배움을 잇고, 다양한 지원 활동을 펼쳐요",
         "3단계 · 보육과정을 돌아보고 평가해 다음 놀이에 반영해요",
       ] },
-      { icon: "🌏", name: "우주만물은 내 친구", sub: "친환경 · 인성 · 명상", points: [
+      { icon: "🌏", name: "우주만물은 내 친구", sub: "친환경 · 인성 · 명상",
+        photos: ["images/focus-walk.jpg", "images/focus-logs.jpg", "images/focus-nature-art.jpg", "images/focus-garden.jpg"],
+        points: [
         "숲 유치원 체험활동 (만 4~5세)",
         "사람과 마음을 나누는 교감 명상",
         "텃밭·꽃밭 가꾸기, 동식물 기르기",
@@ -163,7 +165,7 @@ const SITE = {
       { icon: "📖", name: "그림책놀이", text: "생각 근육과 마음 근육을 키워 주는 독서 활동", photo: "images/edu3.jpg" },
       { icon: "💚", name: "마음놀이", text: "내 마음을 알고 친구 마음을 살피는 정서 놀이", photo: "images/edu4.jpg" },
       { icon: "🪁", name: "전통문화놀이", text: "떡 만들기, 전통놀이, 세시풍속으로 우리 문화를 몸으로 느껴요", photo: "" },
-      { icon: "🌱", name: "농사이야기", text: "씨앗을 심고 물을 주며 기르고 거두는 기쁨을 함께 나눠요", photo: "images/farm-play.jpg" },
+      { icon: "🌱", name: "농사이야기", text: "씨앗을 심고 물을 주며 기르고 거두는 기쁨을 함께 나눠요", photo: "images/farm-cucumber.jpg" },
     ],
   },
 
@@ -196,6 +198,7 @@ const SITE = {
       { photo: "images/farm-play.jpg", text: "가족과 함께한 농장 놀이 체험" },
       { photo: "images/puppet-show.jpg", text: "두근두근 인형극 보는 날" },
       { photo: "images/snow-day.jpg", text: "하얀 눈이 내린 우리 어린이집" },
+      { photo: "images/garden-cucumber.jpg", text: "우리 텃밭에서 직접 딴 오이" },
     ],
     moreText: "더 많은 이야기 보기",
     moreLink: "",   // 블로그·인스타 주소 (예: "https://blog.naver.com/..."), 없으면 "" → 단추 숨김
