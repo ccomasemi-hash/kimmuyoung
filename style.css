@@ -269,3 +269,11 @@ header nav, header .menu-btn { transition: opacity .3s, visibility .3s; }
 .focus-photos .fac:hover img { transform: scale(1.05); }
 @media (max-width: 1000px) { .focus-grid { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .focus-grid { grid-template-columns: 1fr; } .focus-card { padding: 22px 20px; } }
+
+/* 어린이집 소개 아래 사진 */
+.about-gallery { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; margin-top: 56px; }
+.about-gallery figure { margin: 0; }
+.about-gallery img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; transition: transform .5s; }
+.about-gallery figure:hover img { transform: scale(1.04); }
+.about-gallery figcaption { padding: 14px 20px 16px; font-size: 15.5px; color: var(--text-soft); text-align: center; }
+@media (max-width: 640px) { .about-gallery { grid-template-columns: 1fr; gap: 16px; margin-top: 40px; } }

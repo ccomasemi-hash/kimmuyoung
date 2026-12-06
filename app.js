@@ -48,6 +48,7 @@ if (S.about.show) sections.push({
         <div class="highlights">${S.about.highlights.map((h) => `<div class="hl"><b>${esc(h.big)}</b><span>${esc(h.small)}</span></div>`).join("")}</div>
       </div>
     </div>
+    ${S.about.gallery && S.about.gallery.length ? `<div class="about-gallery">${S.about.gallery.map((g) => `<figure class="fac zoom reveal" data-src="${esc(g.photo)}" data-text="${esc(g.text)}"><img src="${esc(g.photo)}" alt="${esc(g.text)}" loading="lazy"><figcaption>${esc(g.text)}</figcaption></figure>`).join("")}</div>` : ""}
   </div></section>`,
 });
 

@@ -70,6 +70,11 @@ const SITE = {
       { big: "평가제 유지", small: "한국보육교육진흥원 어린이집평가인증" },
       { big: "열린어린이집", small: "4년 연속 선정" },
     ],
+    // 소개 아래에 나오는 사진들 — 줄을 더하거나 지워도 됩니다
+    gallery: [
+      { photo: "images/about-autumn.jpg", text: "알록달록 단풍이 물든 가을의 우리 어린이집" },
+      { photo: "images/about-winter.jpg", text: "하얀 눈꽃이 핀 겨울의 우리 어린이집" },
+    ],
   },
 
   /* ---------- 우리 어린이집 캐릭터 ---------- */
