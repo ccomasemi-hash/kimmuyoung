@@ -167,7 +167,7 @@ const SITE = {
     programs: [
       { icon: "🖐️", name: "오감놀이", text: "오감 발달과 정서적 안정, 사회성을 키우는 감각놀이", photo: "images/soil-play.jpg" },
       { icon: "🌲", name: "숲놀이", text: "자연을 관찰하고 자연물로 놀이하며 생태 감수성을 깨워요", photo: "images/forest-play.jpg" },
-      { icon: "📖", name: "그림책놀이", text: "생각 근육과 마음 근육을 키워 주는 독서 활동", photo: "images/edu3.jpg" },
+      { icon: "📖", name: "그림책놀이", text: "생각 근육과 마음 근육을 키워 주는 독서 활동", photo: "images/edu-picturebook.jpg" },
       { icon: "💚", name: "마음놀이", text: "내 마음을 알고 친구 마음을 살피는 정서 놀이", photo: "images/edu4.jpg" },
       { icon: "🪁", name: "전통문화놀이", text: "떡 만들기, 전통놀이, 세시풍속으로 우리 문화를 몸으로 느껴요", photo: "images/edu-tradition-art.jpg" },
       { icon: "🌱", name: "농사이야기", text: "씨앗을 심고 물을 주며 기르고 거두는 기쁨을 함께 나눠요", photo: "images/farm-cucumber.jpg" },
