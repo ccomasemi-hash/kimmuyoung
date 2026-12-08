@@ -91,15 +91,21 @@ if (S.edu.show) sections.push({
   </div></section>`,
 });
 
+// 중점 과제 카드의 사진 묶음 (photoPos: "bottom" 이면 설명글 아래에 나와요)
+const focusPhotos = (f) => f.photos && f.photos.length
+  ? `<div class="focus-photos${f.photoPos === "bottom" ? " bottom" : ""}">${f.photos.map((ph) => `<div class="fac zoom" data-src="${esc(ph)}" data-text="${esc(f.name)}"><img src="${esc(ph)}" alt="" loading="lazy"></div>`).join("")}</div>`
+  : "";
+
 if (S.focus && S.focus.show) sections.push({
   id: "focus", menu: "중점 과제",
   html: `<section class="block" id="focus"><div class="wrap">
     ${head("🪷", S.focus.title)}
     <p class="edu-text reveal">${esc(S.focus.text)}</p>
     <div class="focus-grid">${S.focus.items.map((f) => `<div class="focus-card reveal">
-      ${f.photos && f.photos.length ? `<div class="focus-photos">${f.photos.map((ph) => `<div class="fac zoom" data-src="${esc(ph)}" data-text="${esc(f.name)}"><img src="${esc(ph)}" alt="" loading="lazy"></div>`).join("")}</div>` : ""}
+      ${f.photoPos !== "bottom" ? focusPhotos(f) : ""}
       <div class="focus-top"><span class="focus-icon">${esc(f.icon)}</span><div><h4>${esc(f.name)}</h4><small>${esc(f.sub)}</small></div></div>
       <ul>${f.points.map((t) => `<li>${esc(t)}</li>`).join("")}</ul>
+      ${f.photoPos === "bottom" ? focusPhotos(f) : ""}
     </div>`).join("")}</div>
   </div></section>`,
 });
