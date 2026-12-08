@@ -209,6 +209,13 @@ const SITE = {
       { photo: "images/story-planting.jpg", text: "텃밭에 모종을 심는 날" },
       { photo: "images/story-potato.jpg", text: "영차영차, 우리 손으로 캔 감자" },
       { photo: "images/story-blocks.jpg", text: "블록으로 만든 우리 마을 놀이" },
+      { photo: "images/story-leaf-bracelet.jpg", text: "가을을 손목에 담았어요, 낙엽 팔찌 만들기" },
+      { photo: "images/story-pond.jpg", text: "연못에는 누가 살고 있을까?" },
+      { photo: "images/story-garden1.jpg", text: "고추·가지·감자가 자라는 우리 텃밭" },
+      { photo: "images/story-garden2.jpg", text: "쑥쑥 자라는 상추와 양배추" },
+      { photo: "images/story-garden3.jpg", text: "고구마·수박·참외 모종을 심었어요" },
+      { photo: "images/story-cherry.jpg", text: "빨갛게 익은 앵두 따기" },
+      { photo: "images/story-painting.jpg", text: "알록달록 물감 그림 놀이" },
     ],
     moreText: "더 많은 이야기 보기",
     moreLink: "",   // 블로그·인스타 주소 (예: "https://blog.naver.com/..."), 없으면 "" → 단추 숨김
