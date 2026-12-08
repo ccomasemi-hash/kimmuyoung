@@ -293,3 +293,19 @@ header nav, header .menu-btn { transition: opacity .3s, visibility .3s; }
 #story .story.extra { display: none; }
 #story.show-all .story.extra { display: block; }
 #storyMore { border: 0; cursor: pointer; font-family: inherit; }
+
+/* 어린이집 소개: 자연환경 */
+.nature { margin-top: 64px; background: var(--main-soft); border-radius: 28px; padding: 40px 36px; }
+.nature h3 { font-family: "Jua", sans-serif; font-weight: 400; font-size: 26px; color: var(--main); text-align: center; }
+.nature-text { max-width: 760px; margin: 14px auto 0; text-align: center; line-height: 1.8; word-break: keep-all; }
+.nature-points { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 28px; }
+.nature-points div { background: var(--card); border-radius: 18px; padding: 18px 12px; text-align: center; }
+.nature-points span { display: block; font-size: 30px; }
+.nature-points b { display: block; margin-top: 6px; font-size: 16.5px; }
+.nature-points small { display: block; margin-top: 4px; font-size: 13.5px; color: var(--text-soft); word-break: keep-all; line-height: 1.45; }
+.nature-photos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 24px; }
+.nature-photos figure { margin: 0; }
+.nature-photos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; display: block; transition: transform .5s; }
+.nature-photos figure:hover img { transform: scale(1.04); }
+.nature-photos figcaption { padding: 12px 14px; font-size: 14.5px; color: var(--text-soft); text-align: center; }
+@media (max-width: 860px) { .nature { padding: 30px 18px; } .nature-points { grid-template-columns: 1fr 1fr; } .nature-photos { grid-template-columns: 1fr; } }

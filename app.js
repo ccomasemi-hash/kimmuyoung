@@ -49,6 +49,12 @@ if (S.about.show) sections.push({
       </div>
     </div>
     ${S.about.gallery && S.about.gallery.length ? `<div class="about-gallery">${S.about.gallery.map((g) => `<figure class="fac zoom reveal" data-src="${esc(g.photo)}" data-text="${esc(g.text)}"><img src="${esc(g.photo)}" alt="${esc(g.text)}" loading="lazy"><figcaption>${esc(g.text)}</figcaption></figure>`).join("")}</div>` : ""}
+    ${S.about.nature ? `<div class="nature reveal">
+      <h3>🌿 ${esc(S.about.nature.title)}</h3>
+      <p class="nature-text">${esc(S.about.nature.text)}</p>
+      <div class="nature-points">${S.about.nature.points.map((n) => `<div><span>${esc(n.icon)}</span><b>${esc(n.name)}</b><small>${esc(n.text)}</small></div>`).join("")}</div>
+      <div class="nature-photos">${S.about.nature.photos.map((g) => `<figure class="fac zoom" data-src="${esc(g.photo)}" data-text="${esc(g.text)}"><img src="${esc(g.photo)}" alt="${esc(g.text)}" loading="lazy"><figcaption>${esc(g.text)}</figcaption></figure>`).join("")}</div>
+    </div>` : ""}
   </div></section>`,
 });
 

@@ -75,6 +75,22 @@ const SITE = {
       { photo: "images/about-autumn.jpg", text: "알록달록 단풍이 물든 가을의 우리 어린이집" },
       { photo: "images/about-winter.jpg", text: "하얀 눈꽃이 핀 겨울의 우리 어린이집" },
     ],
+    // 자연환경 소개 — photos 줄을 더하거나 바꿔도 됩니다
+    nature: {
+      title: "자연과 함께 자라는 우리 어린이집",
+      text: "퇴계연꽃어린이집 마당에는 여름마다 연꽃이 피는 연못과 아이들이 직접 가꾸는 텃밭, 열매가 열리는 과일나무가 있습니다. 연잎 위에 맺힌 빗방울, 연못가에 놀러 온 개구리, 쑥쑥 자라는 채소와 빨갛게 익는 앵두를 날마다 가까이에서 보고 만지며, 아이들은 자연의 모든 생명을 소중히 여기는 마음을 키워 갑니다.",
+      points: [
+        { icon: "🪷", name: "연꽃 연못", text: "연꽃과 개구리가 사는 작은 생태 연못" },
+        { icon: "🥬", name: "텃밭", text: "모종을 심고 기르고 거두는 우리 밭" },
+        { icon: "🍎", name: "과일나무", text: "사과·앵두가 열리는 나무 관찰" },
+        { icon: "🌳", name: "사계절 마당", text: "꽃, 단풍, 눈을 계절마다 만나요" },
+      ],
+      photos: [
+        { photo: "images/lotus.jpg", text: "여름이면 연꽃이 가득 피는 연못" },
+        { photo: "images/story-pond.jpg", text: "생명이 살아 숨 쉬는 연못" },
+        { photo: "images/story-garden2.jpg", text: "아이들이 가꾸는 텃밭" },
+      ],
+    },
   },
 
   /* ---------- 우리 어린이집 캐릭터 ---------- */
