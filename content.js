@@ -192,7 +192,7 @@ const SITE = {
   /* ---------- 오늘의 풍경 (활동 사진) ---------- */
   story: {
     show: true,
-    title: "오늘의 풍경",
+    title: "작은 연꽃들의 이야기",
     // 사진을 더 넣고 싶으면 { photo: "...", text: "..." }, 한 줄을 복사해 붙이세요
     items: [
       { photo: "images/lotus.jpg", text: "여름이면 연꽃이 피는 우리 마당" },

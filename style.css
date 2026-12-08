@@ -277,3 +277,12 @@ header nav, header .menu-btn { transition: opacity .3s, visibility .3s; }
 .about-gallery figure:hover img { transform: scale(1.04); }
 .about-gallery figcaption { padding: 14px 20px 16px; font-size: 15.5px; color: var(--text-soft); text-align: center; }
 @media (max-width: 640px) { .about-gallery { grid-template-columns: 1fr; gap: 16px; margin-top: 40px; } }
+
+/* 태블릿 크기: 메뉴가 한 줄에 다 들어가지 않으면 ☰ 단추로 접기 */
+@media (max-width: 1060px) and (min-width: 861px) {
+  .menu-btn { display: block; }
+  nav { position: fixed; top: 72px; left: 0; right: 0; background: var(--bg); box-shadow: 0 10px 20px rgba(0,0,0,.08); display: none; }
+  nav.open { display: block; }
+  nav ul { flex-direction: column; padding: 10px 16px 18px; gap: 2px; }
+  nav a, header.solid nav a { color: var(--text); text-shadow: none; padding: 12px 14px; font-size: 16px; }
+}
