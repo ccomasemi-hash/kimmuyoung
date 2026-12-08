@@ -206,6 +206,9 @@ const SITE = {
       { photo: "images/puppet-show.jpg", text: "두근두근 인형극 보는 날" },
       { photo: "images/snow-day.jpg", text: "하얀 눈이 내린 우리 어린이집" },
       { photo: "images/garden-cucumber.jpg", text: "우리 텃밭에서 직접 딴 오이" },
+      { photo: "images/story-planting.jpg", text: "텃밭에 모종을 심는 날" },
+      { photo: "images/story-potato.jpg", text: "영차영차, 우리 손으로 캔 감자" },
+      { photo: "images/story-blocks.jpg", text: "블록으로 만든 우리 마을 놀이" },
     ],
     moreText: "더 많은 이야기 보기",
     moreLink: "",   // 블로그·인스타 주소 (예: "https://blog.naver.com/..."), 없으면 "" → 단추 숨김
