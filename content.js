@@ -88,7 +88,7 @@ const SITE = {
       photos: [
         { photo: "images/lotus.jpg", text: "여름이면 연꽃이 가득 피는 연못" },
         { photo: "images/story-pond.jpg", text: "생명이 살아 숨 쉬는 연못" },
-        { photo: "images/story-garden2.jpg", text: "아이들이 가꾸는 텃밭" },
+        { photo: "images/nature-corn.jpg", text: "옥수수가 쑥쑥 자라는 우리 텃밭" },
       ],
     },
   },
