@@ -288,3 +288,8 @@ header nav, header .menu-btn { transition: opacity .3s, visibility .3s; }
   nav ul { flex-direction: column; padding: 10px 16px 18px; gap: 2px; }
   nav a, header.solid nav a { color: var(--text); text-shadow: none; padding: 12px 14px; font-size: 16px; }
 }
+
+/* 작은 연꽃들의 이야기: 처음엔 일부만, "더 보기"를 누르면 모두 */
+#story .story.extra { display: none; }
+#story.show-all .story.extra { display: block; }
+#storyMore { border: 0; cursor: pointer; font-family: inherit; }

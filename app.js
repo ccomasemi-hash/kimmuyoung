@@ -125,8 +125,9 @@ if (S.story.show) sections.push({
   id: "story", menu: S.story.title,
   html: `<section class="block" id="story"><div class="wrap">
     ${head("📷", S.story.title)}
-    <div class="stories">${S.story.items.map((it) => `<div class="story reveal" data-src="${esc(it.photo)}" data-text="${esc(it.text)}">
-      <img src="${esc(it.photo)}" alt="${esc(it.text)}"><p>${esc(it.text)}</p></div>`).join("")}</div>
+    <div class="stories">${S.story.items.map((it, i) => `<div class="story reveal${S.story.firstShow && i >= S.story.firstShow ? " extra" : ""}" data-src="${esc(it.photo)}" data-text="${esc(it.text)}">
+      <img src="${esc(it.photo)}" alt="${esc(it.text)}" loading="lazy"><p>${esc(it.text)}</p></div>`).join("")}</div>
+    ${S.story.firstShow && S.story.items.length > S.story.firstShow ? `<div class="more"><button type="button" class="btn btn-main" id="storyMore">사진 더 보기 (${S.story.items.length - S.story.firstShow}장) ▾</button></div>` : ""}
     ${S.story.moreLink ? `<div class="more"><a class="btn btn-main" href="${esc(S.story.moreLink)}" target="_blank" rel="noopener">${esc(S.story.moreText)} →</a></div>` : ""}
   </div></section>`,
 });
@@ -218,6 +219,13 @@ const io = new IntersectionObserver((entries) => {
   entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("on"); io.unobserve(en.target); } });
 }, { threshold: 0.12 });
 document.querySelectorAll(".reveal").forEach((el) => io.observe(el));
+
+// 작은 연꽃들의 이야기: "사진 더 보기" 단추
+const storyMore = document.getElementById("storyMore");
+if (storyMore) storyMore.addEventListener("click", () => {
+  document.getElementById("story").classList.add("show-all");
+  storyMore.parentElement.remove();
+});
 
 const lb = document.getElementById("lightbox");
 document.querySelectorAll(".story, .fac.zoom").forEach((el) => el.addEventListener("click", () => {

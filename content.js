@@ -195,6 +195,8 @@ const SITE = {
   story: {
     show: true,
     title: "작은 연꽃들의 이야기",
+    // 처음에 보여 줄 사진 수 (나머지는 "더 보기" 단추를 누르면 나와요)
+    firstShow: 12,
     // 사진을 더 넣고 싶으면 { photo: "...", text: "..." }, 한 줄을 복사해 붙이세요
     items: [
       { photo: "images/lotus.jpg", text: "여름이면 연꽃이 피는 우리 마당" },
@@ -216,6 +218,25 @@ const SITE = {
       { photo: "images/story-garden3.jpg", text: "고구마·수박·참외 모종을 심었어요" },
       { photo: "images/story-cherry.jpg", text: "빨갛게 익은 앵두 따기" },
       { photo: "images/story-painting.jpg", text: "알록달록 물감 그림 놀이" },
+      { photo: "images/story-farm-photo.jpg", text: "초록 목장에서 젖소 친구들과 찰칵" },
+      { photo: "images/story-color-rain.jpg", text: "알록달록 색깔 비 놀이" },
+      { photo: "images/story-tomato.jpg", text: "말랑말랑 토마토 촉감 놀이" },
+      { photo: "images/story-dino1.jpg", text: "공룡 친구들과 놀아요" },
+      { photo: "images/story-dino2.jpg", text: "커다란 공룡이 나타났어요!" },
+      { photo: "images/story-sea.jpg", text: "푸른 바다에서 해녀 놀이" },
+      { photo: "images/story-horse.jpg", text: "말에게 여물을 주어요" },
+      { photo: "images/story-harvest.jpg", text: "황금 들판 가을 추수 놀이" },
+      { photo: "images/story-cpr1.jpg", text: "심폐소생술을 배워요" },
+      { photo: "images/story-cpr2.jpg", text: "119 안전 체험 교실" },
+      { photo: "images/story-family1.jpg", text: "연꽃 가족운동회, 엄마 아빠와 함께 걸어요" },
+      { photo: "images/story-family2.jpg", text: "연꽃 가족운동회, 출렁출렁 빨간 물결" },
+      { photo: "images/story-family3.jpg", text: "연꽃 가족운동회, 다 함께 줄다리기" },
+      { photo: "images/story-pool1.jpg", text: "시원한 여름 물놀이" },
+      { photo: "images/story-pool2.jpg", text: "튜브 타고 첨벙첨벙" },
+      { photo: "images/story-eco.jpg", text: "환경사랑 지킴이 캠페인" },
+      { photo: "images/story-box-car.jpg", text: "상자 자동차 타고 출발!" },
+      { photo: "images/story-day100b.jpg", text: "100일 축하 잔치" },
+      { photo: "images/story-stepping.jpg", text: "알록달록 징검다리 신체 놀이" },
     ],
     moreText: "더 많은 이야기 보기",
     moreLink: "",   // 블로그·인스타 주소 (예: "https://blog.naver.com/..."), 없으면 "" → 단추 숨김
